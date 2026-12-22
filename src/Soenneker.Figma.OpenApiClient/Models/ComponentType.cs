@@ -3,13 +3,13 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Figma.OpenApiClient.Models
 {
-    /// <summary>The type of this node, represented by the string literal &quot;COMPONENT_SET&quot;</summary>
+    /// <summary>The type of this node, represented by the string literal &quot;COMPONENT&quot;</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public enum ComponentSetNode_type
+    public enum ComponentType
     {
-        [EnumMember(Value = "COMPONENT_SET")]
+        [EnumMember(Value = "COMPONENT")]
         #pragma warning disable CS1591
-        ComponentSet,
+        Component,
         #pragma warning restore CS1591
     }
 }

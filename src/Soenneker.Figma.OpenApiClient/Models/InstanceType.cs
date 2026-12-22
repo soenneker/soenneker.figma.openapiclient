@@ -3,13 +3,13 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Figma.OpenApiClient.Models
 {
-    /// <summary>The type of this node, represented by the string literal &quot;TRANSFORM_GROUP&quot;</summary>
+    /// <summary>The type of this node, represented by the string literal &quot;INSTANCE&quot;</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public enum TransformGroupNode_type
+    public enum InstanceType
     {
-        [EnumMember(Value = "TRANSFORM_GROUP")]
+        [EnumMember(Value = "INSTANCE")]
         #pragma warning disable CS1591
-        TransformGroup,
+        Instance,
         #pragma warning restore CS1591
     }
 }

@@ -3,13 +3,13 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Figma.OpenApiClient.Models
 {
-    /// <summary>The type of this node, represented by the string literal &quot;INSTANCE&quot;</summary>
+    /// <summary>The type of this node, represented by the string literal &quot;FRAME&quot;</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public enum InstanceNode_type
+    public enum FrameType
     {
-        [EnumMember(Value = "INSTANCE")]
+        [EnumMember(Value = "FRAME")]
         #pragma warning disable CS1591
-        Instance,
+        Frame,
         #pragma warning restore CS1591
     }
 }
